@@ -1,0 +1,27 @@
+Jenner 0.1.0 (Unlicensed - limited to 100 observations)
+Get a license at https://jenneranalytics.com/license
+
+NOTE: Option OBS changed to 100.
+NOTE: Option OBS changed to 30.
+NOTE: DATA xpt_hdr_samples
+
+
+NOTE: Wrote xpt_hdr_samples (3 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA xpt_classified
+
+
+NOTE: Read 3 rows from xpt_hdr_samples.
+NOTE: Wrote xpt_classified (3 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=xpt_classified
+
+NOTE: PROC PRINT completed: 3 observations printed, 4 variables
+NOTE: PROC FREQ
+NOTE: ODS plot written: freq_mosaic_source_is_corrupt.spec.json
+NOTE: PROC FREQ statement used.
+

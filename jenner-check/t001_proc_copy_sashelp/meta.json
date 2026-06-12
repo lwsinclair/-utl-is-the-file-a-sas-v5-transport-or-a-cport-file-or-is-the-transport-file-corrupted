@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_proc_copy_sashelp",
+  "source_file": "utl-is-the-file-a-sas-v5-transport-cport-or-is-the-tranport-file-corrupted.sas",
+  "source_blob_sha": "959579c3c8983e4c5e497e11d30e5a10e460b5f7",
+  "source_commit": "d85cc307d81bc1f4a6a27a38d900d70c757e512d",
+  "tier": "real_data",
+  "notes": "PROC COPY from sashelp to work (the repo demonstrates PROC COPY as the method to create V5 transport files). Hardcoded Windows path 'd:/xpt/sasxpt.xpt' substituted with in-memory work library. PROC CONTENTS and PROC MEANS added to show dataset structure as documented in repo."
+}

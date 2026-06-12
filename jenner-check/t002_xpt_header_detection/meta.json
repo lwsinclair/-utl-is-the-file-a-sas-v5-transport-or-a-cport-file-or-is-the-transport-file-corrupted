@@ -1,0 +1,8 @@
+{
+  "bundle": "t002_xpt_header_detection",
+  "source_file": "utl-is-the-file-a-sas-v5-transport-cport-or-is-the-tranport-file-corrupted.sas",
+  "source_blob_sha": "959579c3c8983e4c5e497e11d30e5a10e460b5f7",
+  "source_commit": "d85cc307d81bc1f4a6a27a38d900d70c757e512d",
+  "tier": "real_data",
+  "notes": "Header detection logic from the repo's documentation. The repo shows verbatim hex dumps of V5 transport and CPORT file headers; this bundle uses those same header strings (minus asterisks that SAS parses as comment delimiters) to demonstrate the classification DATA step. Note: 'data headers;' fails in Jenner (Jenner bug 403071); dataset renamed to xpt_hdr_samples to work around."
+}

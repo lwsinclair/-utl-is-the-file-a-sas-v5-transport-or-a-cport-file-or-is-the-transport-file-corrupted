@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-06-12T04:03:42Z",
+  "_captured_run_id": "r_019eb9fab8e579f3ade60a177482cba9",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: DATA xpt_hdr_samples",
+    "NOTE: Wrote xpt_hdr_samples (3 rows, 3 columns).",
+    "NOTE: DATA xpt_classified",
+    "NOTE: Wrote xpt_classified (3 rows, 5 columns)."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

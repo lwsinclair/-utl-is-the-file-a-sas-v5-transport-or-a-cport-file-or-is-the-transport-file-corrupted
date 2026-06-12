@@ -1,0 +1,22 @@
+                                        SAS Transport File Header Classification                                        
+
+     SOURCE  REC_NUM          FORMAT_TYPE  IS_CORRUPT
+sasxpt.xpt         1  V5 Transport (XPT)   NO
+sasxpt.xpt         2  (subsequent record)  NO
+corrupt.xpt        2  (subsequent record)  YES
+
+                                                 File Integrity Summary                                                 
+
+                                                   The FREQ Procedure
+
+Table of source by is_corrupt
+
+source      |        NO |       YES |      Total
+------------+-----------+-----------+-----------
+corrupt.xpt |         0 |         1 |          1
+------------+-----------+-----------+-----------
+sasxpt.xpt  |         2 |         0 |          2
+------------+-----------+-----------+-----------
+Total       |         2 |         1 |          3
+
+
